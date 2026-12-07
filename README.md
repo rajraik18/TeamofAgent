@@ -55,4 +55,6 @@ The architect uses only as many lanes as the product has independent work for. A
 | `.claude/commands/build-product.md` | The workflow: phases, hand-offs, number of fix rounds. |
 | `CLAUDE.md` | Standing rules for the team lead. |
 
+To set up the same team in another repository, paste the prompt in `SETUP_PROMPT.md` into Claude Code there.
+
 To pin a preferred tech stack for every product, state it in the architect's file; to pin it for one product, put it in the spec's Constraints.
